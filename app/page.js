@@ -59,7 +59,7 @@ export default function Home() {
       {/* Fact End */}
 
       {/* About Start */}
-      <div className="container-fluid py-5 my-5">
+      <div className="container-fluid py-5 my-5" id="about">
         <div className="container pt-5">
           <div className="row g-5">
             <div className="col-lg-5 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".3s">
@@ -83,7 +83,7 @@ export default function Home() {
       {/* About End */}
 
       {/* Services Start */}
-      <div className="container-fluid services py-5 mb-5">
+      <div className="container-fluid services py-5 mb-5" id="services">
         <div className="container">
           <div className="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style={{ maxWidth: '600px' }}>
             <h5 className="text-primary">{data.services.subtitle}</h5>
@@ -122,7 +122,7 @@ export default function Home() {
       {/* Our Clients End */}
 
       {/* Blog Start */}
-      <div className="container-fluid blog py-5 mb-5">
+      <div className="container-fluid blog py-5 mb-5" id="blog">
         <div className="container">
           <div className="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style={{ maxWidth: '600px' }}>
             <h5 className="text-primary">{data.blog.subtitle}</h5>
@@ -168,7 +168,7 @@ export default function Home() {
       {/* Blog End */}
 
       {/* Contact Start */}
-      <div className="container-fluid py-5 mb-5">
+      <div className="container-fluid py-5 mb-5" id="contact">
         <div className="container">
           <div className="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style={{ maxWidth: '600px' }}>
             <h5 className="text-primary">{data.contact.subtitle}</h5>
